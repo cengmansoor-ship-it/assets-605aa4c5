@@ -1,1 +1,1 @@
-{"run":"51439830936","url":"","port":"","health":"","restarts":0,"up":20734,"ts":1798081270,"status":"running","err":"Traceback (most recent call last):","next":"villeyidea/assets-605aa4c5","next_ts":1798081270}
+{"run":"51439830936","url":"","port":"","health":"","restarts":0,"up":21010,"ts":1798081546,"status":"stopped","err":"Traceback (most recent call last):","next":"villeyidea/assets-605aa4c5","next_ts":1798081270}
